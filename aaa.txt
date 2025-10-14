@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A&A FRAGRANCES</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #4b3e8a;
+      color: white;
+      padding: 20px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 2px;
+    }
+    main {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .description {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    .products {
+      background: white;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(75, 62, 138, 0.1);
+    }
+    .products p {
+      font-style: italic;
+      color: #666;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background-color: #4b3e8a;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-size: 1.1em;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      min-width: 180px;
+    }
+    .btn:hover {
+      background-color: #352c6d;
+    }
+    footer {
+      margin: 50px 0 20px;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>A&A FRAGRANCES</h1>
+  </header>
+  <main>
+    <div class="description">
+      <p>مرحبا بكم في A&A FRAGRANCES، حيث نقدم أفضل البرفنات بجودة عالية وروائح لا تُنسى.</p>
+    </div>
+
+    <section class="products">
+      <h2>منتجاتنا</h2>
+      <p>المنتجات ستُضاف قريبًا. تابعونا للمزيد!</p>
+    </section>
+
+    <section class="buttons">
+      <a class="btn" href="https://wa.me/201009519147?text=مرحباً%20أريد%20طلب%20منتج%20من%20A&A%20FRAGRANCES" target="_blank" rel="noopener noreferrer">
+        اطلب عبر واتساب
+      </a>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfDgSjx1xoHgUPVJ7nO2uZzTnAQh2KRxSyk1snfFY9B-LHz6Q/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer">
+        اطلب عبر نموذج الطلب
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 A&A FRAGRANCES. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
